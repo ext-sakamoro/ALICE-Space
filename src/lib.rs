@@ -76,6 +76,7 @@ pub mod multipath;
 pub mod nequick;
 pub mod omm;
 pub mod orbit;
+pub mod plane_rect;
 pub mod propagator;
 pub mod qzss_l1s;
 pub mod qzss_l6;
