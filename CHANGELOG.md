@@ -4,6 +4,9 @@ All notable changes to ALICE-Space will be documented in this file.
 
 ## [Unreleased]
 
+### Security
+- serde / serde_core / serde_derive を 1.0.229 から 1.0.230 へ (1.0.229 が取り下げられた、Cargo.lock、他の依存は動かしていない)
+
 ### Changed
 - CI: 公開文の検査 (`scripts/public_text.sh` / `.github/workflows/public-text.yml` / `scripts/test_public_text.py`) を ALICE-Audit の版にそろえ、検査器の pin を ALICE-Law a5824065 に上げた 枝の最初の push はその push が新しく公開する commit だけを読む
 - 依存 `alice-det-math` を rev 固定 (0.5.1) から `branch = "main"` + `version = "0.6"` に、`alice-ephemeris` を rev 固定 (4d5a13f) から `branch = "main"` + `version = "0.1"` に (他の crate と同じ 1 つの det-math に解決する) Ephemeris の `moon98` が `MoonPv` を返すので `ForceModel` は `.geocentric` の位置を使う (値は同じ)
