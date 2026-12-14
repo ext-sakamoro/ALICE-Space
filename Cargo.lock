@@ -5,12 +5,12 @@ version = 4
 [[package]]
 name = "alice-det-math"
 version = "0.6.1"
-source = "git+https://github.com/ext-sakamoro/ALICE-DetMath?branch=main#61e1c66afcacc49a05c2707b79aec766a3008ab4"
+source = "git+https://github.com/ext-sakamoro/ALICE-DetMath?branch=main#75fc0145175055dd724842187684f54169959fbe"
 
 [[package]]
 name = "alice-ephemeris"
 version = "0.1.0"
-source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#538e33ce251c4043e28855dd056f4fbbe459d144"
+source = "git+https://github.com/ext-sakamoro/ALICE-Ephemeris?branch=main#61ea442ee89a87df66f412676f67fc7dc318dd21"
 dependencies = [
  "alice-det-math",
 ]
